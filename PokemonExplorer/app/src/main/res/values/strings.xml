@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PokemonExplorer</string>
+    <string name="enter_type">Enter Pokémon type</string>
+    <string name="type_hint">fire, water, grass, electric...</string>
+    <string name="pokemon_image">Pokemon image</string>
+    <string name="search">Search</string>
+</resources>
